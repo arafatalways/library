@@ -1,7 +1,7 @@
 export const BooksForm = () => {
   return (
     <section className="w-full py-16 px-6 md:px-12 lg:px-20 ">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center md:items-start gap-10">
+      <div className="max-w-7xl flex flex-col md:flex-row items-center md:items-start gap-10">
 
         {/* Left Text */}
         <div className="flex flex-col gap-4 text-gray-900 md:max-w-[400px]">

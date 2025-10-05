@@ -3,7 +3,7 @@ import { MdOutlineSearch } from "react-icons/md";
 function Banner() {
   return (
     <section className="w-full py-16 px-6 md:px-12 lg:px-20">
-      <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+      <div className="max-w-7xl grid lg:grid-cols-2 gap-12 items-center">
 
         {/* Left Content */}
         <div className="flex flex-col gap-8">

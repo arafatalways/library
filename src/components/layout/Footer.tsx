@@ -1,7 +1,7 @@
 function Footer() {
     return (
         <>
-            <footer className="bg-white dark:bg-[#04070c] mx-20 rounded-[10px]">
+            <footer className="bg-white dark:bg-[#04070c] rounded-[10px]">
                 <div className="mx-auto max-w-screen-xl px-4 py-8 sm:px-6 lg:px-8">
                     <div className="lg:flex lg:items-start lg:gap-8">
                         <div className="text-teal-600 dark:text-teal-300">
