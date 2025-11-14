@@ -1,31 +1,35 @@
-import { ModeToggle } from "@/components/mode-toggle"
-import { Button } from "@/components/ui/button"
+import { ModeToggle } from "@/components/mode-toggle";
+import { Button } from "@/components/ui/button";
 import {
   NavigationMenu,
   NavigationMenuItem,
   NavigationMenuLink,
   NavigationMenuList,
-} from "@/components/ui/navigation-menu"
+} from "@/components/ui/navigation-menu";
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from "@/components/ui/popover"
-import { Link } from "react-router"
+} from "@/components/ui/popover";
+import { Link } from "react-router";
 
 // Navigation links array to be used in both desktop and mobile menus
 const navigationLinks = [
-  { href: "/", label: "Home"},
+  { href: "/", label: "Home" },
   { href: "classic-books", label: "Classic Books" },
   { href: "trending-books", label: "Trending Books" },
   { href: "contact", label: "Contact" },
-]
+];
 
 export default function Navbar() {
   return (
     <header className="border-b px-4 md:px-6">
       <div className="flex h-16 items-center justify-between gap-4">
-        <img className="w-[40px] rounded-[10px] border-4 border-gray-500" src="./public/images/book-logo.jpg" alt="Logo"/>
+        <img
+          className="w-[40px] rounded-[10px] border-4 border-gray-500"
+          src="public/images/book-logo.jpg"
+          alt="Logo"
+        />
         {/* Left side */}
         <div className="flex items-center gap-2">
           {/* Mobile menu trigger */}
@@ -69,11 +73,11 @@ export default function Navbar() {
                   {navigationLinks.map((link, index) => (
                     <NavigationMenuItem key={index} className="w-full">
                       <NavigationMenuLink asChild>
-                        <Link 
-                        to={link.href}
-                        className="text-muted-foreground hover:text-primary py-1.5 font-medium"
+                        <Link
+                          to={link.href}
+                          className="text-muted-foreground hover:text-primary py-1.5 font-medium"
                         >
-                        {link.label}
+                          {link.label}
                         </Link>
                       </NavigationMenuLink>
                     </NavigationMenuItem>
@@ -94,12 +98,11 @@ export default function Navbar() {
                   <NavigationMenuItem key={index}>
                     <NavigationMenuLink>
                       <Link
-                       to={link.href}
-                      className="text-muted-foreground text-[18px] font-semibold hover:text-primary py-1.5">
-                    
-                      {link.label}
+                        to={link.href}
+                        className="text-muted-foreground text-[18px] font-semibold hover:text-primary py-1.5"
+                      >
+                        {link.label}
                       </Link>
-                     
                     </NavigationMenuLink>
                   </NavigationMenuItem>
                 ))}
@@ -109,14 +112,17 @@ export default function Navbar() {
         </div>
         {/* Right side */}
         <div className="flex items-center gap-2">
-          <Button asChild variant="ghost" size="sm" className="text-sm">
-            <a href="#">Sign In</a>
-          </Button>
+          <Button
+            asChild
+            variant="ghost"
+            size="sm"
+            className="text-sm"
+          ></Button>
           <Button asChild size="sm" className="text-sm">
             <ModeToggle />
           </Button>
         </div>
       </div>
     </header>
-  )
+  );
 }

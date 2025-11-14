@@ -2,19 +2,26 @@ import { MdOutlineSearch } from "react-icons/md";
 
 function Banner() {
   return (
-    <section className="w-full py-16 px-6 md:px-12 lg:px-20">
+    <section className="container mx-auto w-full py-16 px-6 md:px-12">
       <div className="max-w-7xl grid lg:grid-cols-2 gap-12 items-center">
-
         {/* Left Content */}
         <div className="flex flex-col gap-8">
           <h1 className="dark:text-white text-4xl sm:text-5xl md:text-6xl font-extrabold leading-snug text-gray-900">
             <div className="flex items-center gap-3">
               <span>Nothing</span>
-              <img className="w-36 sm:w-40 md:w-44" src="/images/Vector.svg" alt="Vector" />
+              <img
+                className="w-36 sm:w-40 md:w-44"
+                src="/images/Vector.svg"
+                alt="Vector"
+              />
             </div>
             Better Than
             <div className="flex items-center gap-3 mt-2">
-              <img className="w-24 sm:w-28 md:w-32" src="/images/Component 1.svg" alt="Component" />
+              <img
+                className="w-24 sm:w-28 md:w-32"
+                src="/images/Component 1.svg"
+                alt="Component"
+              />
               <span>To Read</span>
             </div>
           </h1>
@@ -24,7 +31,11 @@ function Banner() {
               <p>Start reading at our library now!</p>
               <span>Search your book by name or ISBN</span>
             </div>
-            <img className="w-20 sm:w-24 md:w-28" src="/images/Vector-2.svg" alt="Illustration" />
+            <img
+              className="w-20 sm:w-24 md:w-28"
+              src="/images/Vector-2.svg"
+              alt="Illustration"
+            />
           </div>
 
           {/* Search Box */}
@@ -38,11 +49,12 @@ function Banner() {
           </div>
 
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 items-center text-gray-700 text-sm sm:text-base">
-            <button className="bg-indigo-600 text-white px-4 py-2 rounded-full shadow hover:bg-indigo-700 transition-colors duration-300">
+            <button className=" dark:text-white px-4 py-2 rounded-full shadow transition-colors duration-300">
               Search Book
             </button>
             <span>
-              Don’t Find Your Book? <strong className="text-indigo-600">Submit a request</strong>
+              Don’t Find Your Book?{" "}
+              <strong className="text-indigo-600">Submit a request</strong>
             </span>
           </div>
         </div>
